@@ -8,7 +8,7 @@ To build `printMP4` set `mmtisobmff_BUILD_BINARIES` variable while configuring t
   ```
   $ cmake -S mmtisobmff -B build -DCMAKE_BUILD_TYPE=Release -Dmmtisobmff_BUILD_BINARIES=True
   ```
-Read [build instructions](/Build) to learn how to configure and build the project
+Read [build instructions](Build) to learn how to configure and build the project
 
 If build process is successfully finished, the MPEG-H decoder command-line tool **printMP4** can be found in the _build/bin_ folder.
 
