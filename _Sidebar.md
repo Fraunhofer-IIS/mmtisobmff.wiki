@@ -10,8 +10,8 @@
   - [WebAssembly](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/WebAssembly)
   - [Toolchains](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Toolchains)
 - Demos
-  - [mp4Combine](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Demos/mp4Combine)
-  - [mp4Defragment](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Demos/mp4Defragment)
-  - [mp4Fragment](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Demos/mp4Fragment)
-  - [mp4Segment](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Demos/mp4Segment)
-  - [printMP4](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Demos/printMP4)
+  - [mp4Combine](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/mp4Combine)
+  - [mp4Defragment](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/mp4Defragment)
+  - [mp4Fragment](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/mp4Fragment)
+  - [mp4Segment](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/mp4Segment)
+  - [printMP4](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/printMP4)
