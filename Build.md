@@ -4,7 +4,6 @@
 The build generally requires [CMake][] (at least version 3.16) and a suitable toolchain to be installed on your system.
 
 Independent of the build target, you can configure the build with the following CMake variables:
-- `mmtisobmff_BUILD_TEST`: a Boolean variable that controls if the unit tests and integration tests in the _test_ folder are built. The default value is `OFF`.
 - `mmtisobmff_BUILD_BINARIES`: a Boolean variable that controls if the demo tools in the _demo_ folder are built. The default value is `OFF`.
 - `mmtisobmff_BUILD_DOC`: a Boolean variable that controls if the Doxygen documentation in the _doc_ folder is built. The documentation is generated from the comments in the source files and requires [Doxygen][] to be installed. The default value is `OFF`.
 - `CMAKE_BUILD_TYPE`: a [standard CMake variable][CMAKE_BUILD_TYPE] controlling optimization level and debug symbols. It is recommended to always set this to `Release`, unless you are doing development on the software.
