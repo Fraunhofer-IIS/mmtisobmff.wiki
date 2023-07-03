@@ -8,7 +8,7 @@ To build `mp4Segment` set `mmtisobmff_BUILD_BINARIES` variable while configuring
   ```
   $ cmake -S mmtisobmff -B build -DCMAKE_BUILD_TYPE=Release -Dmmtisobmff_BUILD_BINARIES=True
   ```
-Read [build instructions](/Build) to learn how to configure and build the project
+Read [build instructions](Build) to learn how to configure and build the project
 
 If the build process is successfully finished, **mp4Segment** can be found in the _build/bin_ folder
 
