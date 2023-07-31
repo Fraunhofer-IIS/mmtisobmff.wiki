@@ -81,15 +81,6 @@ mmtisobmff is built and tested using the following architectures and toolchains:
         apple-clang 12.0.5
     </td>
   </tr>
-  <tr>
-    <td><strong>Browser<br />(emscripten)</strong></td>
-    <td>
-        WASM
-    </td>
-    <td>
-        emcc 3.1.33
-    </td>
-  </tr>
 </table>
 
 # Build instructions

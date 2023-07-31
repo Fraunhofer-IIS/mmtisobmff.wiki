@@ -7,7 +7,6 @@
   - [Linux](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Linux)
   - [Android](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Android)
   - [iOS](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/iOS)
-  - [WebAssembly](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/WebAssembly)
   - [Toolchains](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Toolchains)
 - Demos
   - [mp4Combine](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/mp4Combine)
