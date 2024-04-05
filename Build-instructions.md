@@ -1,5 +1,4 @@
 
-
 ## General configuration
 The build generally requires [CMake][] (at least version 3.16) and a suitable toolchain to be installed on your system.
 
@@ -27,7 +26,6 @@ These are basic build instructions. For further information on your specific pla
    The _build/_ folder should, dependent on the set configuration, now contain:
      - _lib/_ subfolder with the built project libraries
      - _doc/_ subfolder with the generated Doxygen documentation
-     
      - _bin/_ subfolder with the built demo tools
 
      NOTE: on Windows the output subfolder will additionally contain _Release_ or _Debug_ subfolder.
@@ -35,11 +33,12 @@ These are basic build instructions. For further information on your specific pla
 ## Target-specific build instructions
 
 We provide more detailed build instructions for the following platforms.
-- [Windows](Windows)
-- [MacOS](MacOS)
-- [Linux](Linux)
-- [Android](Android)
-- [iOS](iOS)
+- [Windows](Build-instructions-for-Windows)
+- [MacOS](Build-instructions-for-MacOS)
+- [Linux](Build-instructions-for-Linux)
+- [Android](Build-instructions-for-Android)
+- [iOS](Build-instructions-for-iOS)
+- [WebAssembly](Build-instructions-for-WebAssembly)
 
 For some platforms, we provide starter toolchain files. You can find more info [here](Toolchains). Further cross-compilation with specific toolchains can be achieved by providing your own [toolchain files][].
 

@@ -1,7 +1,6 @@
-
 # Introduction
 **mmtisobmff** is an ISOBMFF reader and writer library with MPEG-H Audio support.
-Please visit [www.mpegh.com](https://mpegh.com) to learn more about MPEG-H Audio.
+Please visit [www.mpegh.com][mpegh] to learn more about MPEG-H Audio.
 
 # Supported architectures
 
@@ -81,29 +80,44 @@ mmtisobmff is built and tested using the following architectures and toolchains:
         apple-clang 12.0.5
     </td>
   </tr>
+  <tr>
+    <td><strong>Browser<br />(emscripten)</strong></td>
+    <td>
+        WASM
+    </td>
+    <td>
+        emcc 3.1.33
+    </td>
+  </tr>
 </table>
 
 # Build instructions
 
-See [build instructions](Build).
+See [build instructions](Build-instructions).
  
 # Contributing
 
 Contributions may be done through a pull request to the upstream repository.
 
-- Create a fork based on the latest master branch
-- Apply changes to the fork
-- Add the author names to [AUTHORS.md](https://github.com/Fraunhofer-IIS/mmtisobmff/blob/main/AUTHORS.md)
-- Create a pull request to the upstream repository. The request must contain a detailed description of its purpose 
+- Create a fork based on the latest master branch.
+- Apply changes to the fork.
+- Add the author names to [AUTHORS.md][authors].
+- Create a pull request to the upstream repository. The request must contain a detailed description of its purpose.
 
 # Links
-- [www.mpegh.com](https://mpegh.com)
-- [Fraunhofer IIS MPEG-H Audio](https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/mpegh.html)
+- [www.mpegh.com][mpegh]
+- [Fraunhofer IIS MPEG-H Audio][mpegh-broadcast]
 
 # License
 
-Please see the [LICENSE.txt](https://github.com/Fraunhofer-IIS/mmtisobmff/blob/main/LICENSE.txt) file for the terms of use that apply to the software in this repository.
+Please see the [LICENSE.txt][license] file for the terms of use that apply to the software in this repository.
 
-Fraunhofer supports the development of MPEG-H products and services by offering additional software, documentation, and technical advice. In addition, it operates the MPEG-H Trademark Program to ease interoperability testing of end-products. Please visit [www.mpegh.com](https://mpegh.com) for more information.
+Fraunhofer supports the development of MPEG-H products and services by offering additional software, documentation, and technical advice. In addition, it operates the MPEG-H Trademark Program to ease interoperability testing of end-products. Please visit [www.mpegh.com][mpegh] for more information.
 
 For more information, please contact amm-info@iis.fraunhofer.de
+
+
+[mpegh]: https://mpegh.com
+[mpegh-broadcast]: https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/mpegh.html
+[authors]: https://github.com/Fraunhofer-IIS/mmtisobmff/blob/main/AUTHORS.md
+[license]: https://github.com/Fraunhofer-IIS/mmtisobmff/blob/main/LICENSE.txt

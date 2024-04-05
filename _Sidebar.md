@@ -1,16 +1,32 @@
 ## mmtisobmff
 
-- [Home](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/home)
-- [Build instructions](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Build)
-  - [Windows](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Windows)
-  - [MacOS](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/MacOS)
-  - [Linux](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Linux)
-  - [Android](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Android)
-  - [iOS](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/iOS)
-  - [Toolchains](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/Toolchains)
+- [Home][]
+- [Build instructions][]
+  - [Windows][]
+  - [MacOS][]
+  - [Linux][]
+  - [Android][]
+  - [iOS][]
+  - [WebAssembly][]
+  - [Toolchains][]
 - Demos
-  - [mp4Combine](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/mp4Combine)
-  - [mp4Defragment](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/mp4Defragment)
-  - [mp4Fragment](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/mp4Fragment)
-  - [mp4Segment](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/mp4Segment)
-  - [printMP4](https://github.com/Fraunhofer-IIS/mmtisobmff/wiki/printMP4)
+  - [mp4Combine][]
+  - [mp4Defragment][]
+  - [mp4Fragment][]
+  - [mp4Segment][]
+  - [printMP4][]
+
+[Home]: Home
+[Build instructions]: Build-instructions
+[Windows]: Build-instructions-for-Windows
+[MacOS]: Build-instructions-for-MacOS
+[Linux]: Build-instructions-for-Linux
+[Android]: Build-instructions-for-Android
+[iOS]: Build-instructions-for-iOS
+[WebAssembly]: Build-instructions-for-WebAssembly
+[Toolchains]: Toolchains
+[mp4Combine]: mp4Combine
+[mp4Defragment]: mp4Defragment
+[mp4Fragment]: mp4Fragment
+[mp4Segment]: mp4Segment
+[printMP4]: printMP4

@@ -17,7 +17,6 @@ You need to have [CMake][], a generator (e.g. [GNU Make][] or [Ninja][]), and a 
    The _build/_ folder should, dependent on the set configuration, now contain:
      - _lib/_ subfolder with the built project libraries
      - _doc/_ subfolder with the generated Doxygen documentation
-     
      - _bin/_ subfolder with the built demo tools
 
 ## Toolchain files

@@ -1,14 +1,13 @@
-
 # About
-The **[mmtisobmff](https://github.com/Fraunhofer-IIS/mmtisobmff)** repository provides a command-line program that takes a plain MP4 files as input and outputs a remuxed, fragmented MP4 file.
+The **[mmtisobmff][]** repository provides a command-line program that takes a plain MP4 file as input and outputs a remuxed, fragmented MP4 file.
 
 # How to build
 
 To build `mp4Fragment` set `mmtisobmff_BUILD_BINARIES` variable while configuring the project using CMake :
   ```
-  $ cmake -S mmtisobmff -B build -DCMAKE_BUILD_TYPE=Release -Dmmtisobmff_BUILD_BINARIES=True
+  $ cmake -S mmtisobmff -B build -DCMAKE_BUILD_TYPE=Release -Dmmtisobmff_BUILD_BINARIES=ON
   ```
-Read [build instructions](Build) to learn how to configure and build the project
+Read [build instructions](Build-instructions) to learn how to configure and build the project.
 
 If the build process is successfully finished, **mp4Fragment** can be found in the _build/bin_ folder
 
@@ -34,6 +33,11 @@ If the build process is successfully finished, **mp4Fragment** can be found in t
 
 # Example
 
+```
 mp4Fragment -if inputPlain.mp4 -of outputFrag.mp4 -fd 40
+```
+```
 mp4Fragment -if inputPlain.mp4 -of outputFragSidx.mp4 -fd 20 -t sidx
+```
 
+[mmtisobmff]: https://github.com/Fraunhofer-IIS/mmtisobmff
