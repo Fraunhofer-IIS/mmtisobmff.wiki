@@ -38,7 +38,6 @@ We provide more detailed build instructions for the following platforms.
 - [Linux](Build-instructions-for-Linux)
 - [Android](Build-instructions-for-Android)
 - [iOS](Build-instructions-for-iOS)
-- [WebAssembly](Build-instructions-for-WebAssembly)
 
 For some platforms, we provide starter toolchain files. You can find more info [here](Toolchains). Further cross-compilation with specific toolchains can be achieved by providing your own [toolchain files][].
 

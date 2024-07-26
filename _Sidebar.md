@@ -7,7 +7,6 @@
   - [Linux][]
   - [Android][]
   - [iOS][]
-  - [WebAssembly][]
   - [Toolchains][]
 - Demos
   - [mp4Combine][]
@@ -23,7 +22,6 @@
 [Linux]: Build-instructions-for-Linux
 [Android]: Build-instructions-for-Android
 [iOS]: Build-instructions-for-iOS
-[WebAssembly]: Build-instructions-for-WebAssembly
 [Toolchains]: Toolchains
 [mp4Combine]: mp4Combine
 [mp4Defragment]: mp4Defragment
